@@ -1,0 +1,24 @@
+package javabasic;
+
+public class ArrayAssingment {
+
+	public static void main(String[] args) {
+	String names[] = {"Deepak","Ganesh","Ramesh","Gopal","Suresh" };
+	
+	for (int a = 0; a < names.length; a++) {
+		
+	
+	System.out.println(names[a]);
+	}
+	}
+
+}
+
+
+Expected Result:
+
+Deepak
+Ganesh
+Ramesh
+Gopal
+Suresh
